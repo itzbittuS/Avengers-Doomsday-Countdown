@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #000;
+    overflow: hidden;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    height: 100vh;
+    background:
+        linear-gradient(
+            to right,
+            rgba(0,0,0,0.9),
+            rgba(0,0,0,0.6),
+            rgba(0,0,0,0.9)
+        ),
+        url('../images/background.jpg') center/cover no-repeat;
+    padding: 40px 8%;
+    position: relative;
+    color: #fff;
+}
+
+/* Header text */
+.name {
+    font-size: 20px;
+    font-weight: 500;
+    color: #aaa;
+    letter-spacing: 2px;
+}
+
+/* Content */
+.content {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    max-width: 700px;
+}
+
+.content h1 {
+    font-size: 68px;
+    font-weight: 800;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.content h1 span {
+    display: block;
+    color: #10A435;
+    letter-spacing: 3px;
+}
+
+/* Countdown */
+.time {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.time div {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 18px 16px;
+    min-width: 95px;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+.time div p {
+    font-size: 48px;
+    font-weight: 700;
+    color: #10A435;
+}
+
+.time div span {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    color: #ccc;
+    text-transform: uppercase;
+}
+
+/* Button */
+.content button {
+    margin-top: 45px;
+    background: transparent;
+    border: 2px solid #e50914;
+    color: #fff;
+    padding: 14px 38px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s ease;
+}
+
+.content button:hover {
+    background: #e50914;
+    box-shadow: 0 0 30px rgba(229,9,20,0.7);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content h1 {
+        font-size: 42px;
+    }
+
+    .time {
+        flex-wrap: wrap;
+    }
+}
